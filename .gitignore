@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+.env/
+*.egg-info/
+dist/
+build/
+
+# Large model weights (download separately — see README)
+*.pth
+gfpgan_models/
+gfpgan/weights/
+
+# Large dataset files (download from Kaggle/LFW — see README)
+lfw_funneled/
+lfw_funneled.zip
+archive/
+archive.zip
+
+# Computed embeddings / template caches (regenerate by running Main.py)
+*.pkl
+
+# Misc
+*.log
+.python-version
